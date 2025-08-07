@@ -1,0 +1,40 @@
+# Core data science and numerical computing
+pandas>=2.0.0
+numpy>=1.26.0
+scipy>=1.11.0
+scikit-learn>=1.3.0
+
+# Financial data and analysis
+yfinance>=0.2.0
+pandas-datareader>=0.10.0
+
+# Statistical analysis and modeling
+statsmodels>=0.14.0
+arch>=6.0.0
+
+# Visualization
+plotly>=5.17.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+
+# Web framework and API
+fastapi>=0.104.0
+uvicorn>=0.24.0
+pydantic>=2.5.0
+
+# Database and storage
+sqlalchemy>=2.0.0
+
+# Configuration and utilities
+python-dotenv>=1.0.0
+click>=8.1.0
+tqdm>=4.66.0
+
+# Testing
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Development tools
+black>=23.11.0
+flake8>=6.1.0
+mypy>=1.7.0 
